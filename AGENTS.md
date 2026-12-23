@@ -1,6 +1,6 @@
 # Repository Guidelines
 
-A Go web + JSON API starter: chi, pgx, templ, htmx, Tailwind + DaisyUI.
+A Go web + JSON API starter: chi, pgx, templ, htmx, Tailwind + custom CSS.
 Follow a mix of layered architecture and domain-driven design, which keeps
 package boundaries clear.
 
@@ -132,8 +132,8 @@ normal collection of Go packages within the single root `go.mod`.
 
 - Use templ for templating (<https://templ.guide>).
 - Use htmx for SPA-like interactions.
-- Use DaisyUI for every UI component, icon, and theme. Reach for raw Tailwind
-  only when DaisyUI has no built-in.
+- Use Tailwind utilities and local components in `internal/web/assets/app.css`.
+  Define shared colors as theme tokens and reusable styles in the component layer.
 - Chart.js for charts and bars.
 - Feature page props live beside their templates in
   `internal/<feature>/web/*_data.go` as `XxxProps` embedding the shared

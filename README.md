@@ -6,7 +6,7 @@ A minimal Go web + JSON API starter organized by business feature, with explicit
 
 - Go + chi
 - pgx (PostgreSQL) with raw SQL migrations and Go seeders
-- templ + htmx + Tailwind CSS + DaisyUI + Chart.js
+- templ + htmx + Tailwind CSS + local components + Chart.js
 - Social login for the browser (Google/GitHub) with database-backed cookie sessions
 - API auth with short-lived JWT access tokens and rotating refresh tokens
 - Object storage behind one interface (local filesystem or Cloudflare R2)
