@@ -22,8 +22,8 @@ func NewPageHandler(setting config.Setting) PageHandler {
 func (h PageHandler) Home(w http.ResponseWriter, r *http.Request) {
 	props := NewPageProps(h.setting, r, components.Meta{
 		Title:       h.setting.AppName,
-		Description: "Minimal Go starter with chi, pgx, templ, Tailwind, DaisyUI, htmx, and Chart.js.",
-		Keywords:    "go starter,chi,pgx,templ,tailwind,daisyui,htmx,chartjs",
+		Description: "Minimal Go starter with chi, pgx, templ, Tailwind CSS, htmx, and Chart.js.",
+		Keywords:    "go starter,chi,pgx,templ,tailwind,htmx,chartjs",
 		Path:        "/",
 	})
 	if IsHtmx(r) {

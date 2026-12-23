@@ -29,7 +29,7 @@ func Header(appName string, auth HeaderAuthProps) templ.Component {
 			templ_7745c5c3_Var1 = templ.NopComponent
 		}
 		ctx = templ.ClearChildren(ctx)
-		templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 1, "<header class=\"pt-3 sm:pt-5\"><div class=\"navbar rounded-2xl border border-base-300/60 bg-base-100/85 px-3 shadow-lg backdrop-blur sm:px-5\"><div class=\"navbar-start\"><a href=\"/\" class=\"text-lg font-black tracking-tight\">")
+		templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 1, "<header class=\"pt-3 sm:pt-5\"><div class=\"flex min-h-16 items-center rounded-2xl border border-base-300/60 bg-base-100/85 px-3 shadow-lg backdrop-blur sm:px-5\"><div class=\"min-w-0 flex-1 truncate\"><a href=\"/\" class=\"text-lg font-black tracking-tight\">")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
@@ -42,7 +42,7 @@ func Header(appName string, auth HeaderAuthProps) templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 2, "</a></div><div class=\"navbar-center hidden md:flex\"><ul class=\"menu menu-horizontal gap-1 px-1\"><li><a href=\"/\" data-nav-link class=\"btn btn-ghost btn-sm\">Home</a></li><li><a href=\"/about\" data-nav-link class=\"btn btn-ghost btn-sm\">About</a></li><li><a href=\"/readyz\" hx-boost=\"false\" class=\"btn btn-ghost btn-sm\">Readiness</a></li></ul></div><div class=\"navbar-end gap-2\">")
+		templ_7745c5c3_Err = templruntime.WriteString(templ_7745c5c3_Buffer, 2, "</a></div><div class=\"hidden md:flex\"><ul class=\"flex gap-1 px-1\"><li><a href=\"/\" data-nav-link class=\"btn btn-ghost btn-sm\">Home</a></li><li><a href=\"/about\" data-nav-link class=\"btn btn-ghost btn-sm\">About</a></li><li><a href=\"/readyz\" hx-boost=\"false\" class=\"btn btn-ghost btn-sm\">Readiness</a></li></ul></div><div class=\"flex flex-1 items-center justify-end gap-2\">")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}

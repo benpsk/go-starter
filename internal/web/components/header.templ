@@ -2,18 +2,18 @@ package components
 
 templ Header(appName string, auth HeaderAuthProps) {
 	<header class="pt-3 sm:pt-5">
-		<div class="navbar rounded-2xl border border-base-300/60 bg-base-100/85 px-3 shadow-lg backdrop-blur sm:px-5">
-			<div class="navbar-start">
+		<div class="flex min-h-16 items-center rounded-2xl border border-base-300/60 bg-base-100/85 px-3 shadow-lg backdrop-blur sm:px-5">
+			<div class="min-w-0 flex-1 truncate">
 				<a href="/" class="text-lg font-black tracking-tight">{ appName }</a>
 			</div>
-			<div class="navbar-center hidden md:flex">
-				<ul class="menu menu-horizontal gap-1 px-1">
+			<div class="hidden md:flex">
+				<ul class="flex gap-1 px-1">
 					<li><a href="/" data-nav-link class="btn btn-ghost btn-sm">Home</a></li>
 					<li><a href="/about" data-nav-link class="btn btn-ghost btn-sm">About</a></li>
 					<li><a href="/readyz" hx-boost="false" class="btn btn-ghost btn-sm">Readiness</a></li>
 				</ul>
 			</div>
-			<div class="navbar-end gap-2">
+			<div class="flex flex-1 items-center justify-end gap-2">
 				if auth.IsAuthenticated {
 					<a href="/account" data-nav-link class="btn btn-ghost btn-sm">
 						if auth.AvatarURL != "" {

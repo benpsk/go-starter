@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@source "../../**/*.go";
+@source "../../**/*.templ";
+@source "./*.js";
+
+@theme {
+  --color-base-100: light-dark(#fffefa, #251d24);
+  --color-base-200: light-dark(#f6f3ee, #19141a);
+  --color-base-300: light-dark(#ded9d1, #493c45);
+  --color-base-content: light-dark(#30282a, #f5e9de);
+  --color-primary: light-dark(#864128, #ffb88c);
+  --color-primary-content: light-dark(#fff, #321907);
+  --color-secondary: light-dark(#376761, #8ccfc1);
+  --color-error: light-dark(#a32132, #ff9aa6);
+}
+
+@layer base {
+  :root { color-scheme: light dark; }
+  :root[data-theme="silk"] { color-scheme: light; }
+  :root[data-theme="coffee"] { color-scheme: dark; }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-10 cursor-pointer items-center justify-center gap-2 rounded-lg border border-base-300 bg-base-100 px-4 py-2 text-sm font-semibold transition-colors;
+  }
+
+  .btn-sm { @apply min-h-8 px-3 py-1; }
+  .btn-circle { @apply size-8 rounded-full p-0; }
+  .btn-ghost { @apply border-transparent bg-transparent; }
+  .btn-outline { @apply border-current bg-transparent; }
+  .btn:hover, .btn-active { @apply bg-base-300; }
+  .btn-primary { @apply border-transparent bg-primary text-primary-content; }
+  .btn-primary:hover { @apply bg-primary/90; }
+  .btn:focus-visible { @apply outline-2 outline-offset-2 outline-primary; }
+
+  .badge { @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold; }
+  .badge-outline { @apply border border-current; }
+  .badge-primary { @apply text-primary; }
+
+  .alert { @apply rounded-xl border border-base-300 bg-base-200 p-4 text-sm; }
+  .alert-error { @apply border-error/40 bg-error/10 text-error; }
+}
+
+#loading-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  z-index: 9999;
+  opacity: 0;
+  transition: width 0.2s ease, opacity 0.2s ease;
+}
